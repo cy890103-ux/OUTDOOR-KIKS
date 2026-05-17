@@ -1,0 +1,305 @@
+{
+  "products": [
+    {
+      "id": "arcteryx-001",
+      "brand": "Arc'teryx",
+      "name": "Acrux TR GTX",
+      "priceUSD": 225,
+      "priceCNY": 1599,
+      "releaseDate": "2024-11-15",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+      "description": "轻量高性能徒步鞋，采用Gore-Tex防水内靴和3D注塑中底"
+    },
+    {
+      "id": "arcteryx-002",
+      "brand": "Arc'teryx",
+      "name": "Konseal FL",
+      "priceUSD": 185,
+      "priceCNY": 1299,
+      "releaseDate": "2024-10-20",
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80",
+      "description": "轻盈灵活的approach鞋，适合技术性徒步和攀岩"
+    },
+    {
+      "id": "arcteryx-003",
+      "brand": "Arc'teryx",
+      "name": "Bora² GTX",
+      "priceUSD": 275,
+      "priceCNY": 1999,
+      "releaseDate": "2024-09-10",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80",
+      "description": "专业登山靴，配备Vibram鞋底和Gore-Tex Pro防水技术"
+    },
+    {
+      "id": "salomon-001",
+      "brand": "Salomon",
+      "name": "XT-6 Advanced",
+      "priceUSD": 160,
+      "priceCNY": 1099,
+      "releaseDate": "2024-12-01",
+      "image": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80",
+      "description": "经典复古越野跑鞋，配备Quicklace快速系带系统"
+    },
+    {
+      "id": "salomon-002",
+      "brand": "Salomon",
+      "name": "Speedcross 6",
+      "priceUSD": 145,
+      "priceCNY": 999,
+      "releaseDate": "2024-11-20",
+      "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80",
+      "description": "强力抓地越野跑鞋，专为泥地和复杂地形设计"
+    },
+    {
+      "id": "salomon-003",
+      "brand": "Salomon",
+      "name": "Quest 4 GTX",
+      "priceUSD": 175,
+      "priceCNY": 1199,
+      "releaseDate": "2024-10-15",
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80",
+      "description": "防水登山徒步鞋，Energy Cell中底提供出色缓冲"
+    },
+    {
+      "id": "salomon-004",
+      "brand": "Salomon",
+      "name": "Sense Ride 5",
+      "priceUSD": 135,
+      "priceCNY": 899,
+      "releaseDate": "2024-09-25",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+      "description": "全能型公路越野跑鞋，混合地形适用"
+    },
+    {
+      "id": "tnf-001",
+      "brand": "The North Face",
+      "name": "Vectiv Enduris",
+      "priceUSD": 165,
+      "priceCNY": 1149,
+      "releaseDate": "2024-11-10",
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80",
+      "description": "碳纤维推进技术跑鞋，长距离越野首选"
+    },
+    {
+      "id": "tnf-002",
+      "brand": "The North Face",
+      "name": "Flight VECTIV",
+      "priceUSD": 185,
+      "priceCNY": 1299,
+      "releaseDate": "2024-10-25",
+      "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=800&q=80",
+      "description": "竞速型碳板越野跑鞋，轻量极速"
+    },
+    {
+      "id": "tnf-003",
+      "brand": "The North Face",
+      "name": "Thermoball Traction",
+      "priceUSD": 145,
+      "priceCNY": 999,
+      "releaseDate": "2024-12-05",
+      "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80",
+      "description": "保暖防水登山靴，Thermoball隔热技术"
+    },
+    {
+      "id": "tnf-004",
+      "brand": "The North Face",
+      "name": "Nimbus Prime",
+      "priceUSD": 155,
+      "priceCNY": 1079,
+      "releaseDate": "2024-09-15",
+      "image": "https://images.unsplash.com/photo-1491553895911-0055uj8d4e7d?w=800&q=80",
+      "description": "轻量徒步鞋，CRadle后跟缓冲技术"
+    },
+    {
+      "id": "nike-acg-001",
+      "brand": "Nike ACG",
+      "name": "Air Zoom Gaiadome",
+      "priceUSD": 195,
+      "priceCNY": 1399,
+      "releaseDate": "2024-12-10",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+      "description": "户外防护靴，全掌Zoom Air气垫，Gore-Tex防水"
+    },
+    {
+      "id": "nike-acg-002",
+      "brand": "Nike ACG",
+      "name": "ACG React Terra Hawk",
+      "priceUSD": 175,
+      "priceCNY": 1249,
+      "releaseDate": "2024-11-25",
+      "image": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80",
+      "description": "React缓震越野鞋，Nike ACG标志性设计"
+    },
+    {
+      "id": "nike-acg-003",
+      "brand": "Nike ACG",
+      "name": "Air Max 270 CG",
+      "priceUSD": 165,
+      "priceCNY": 1149,
+      "releaseDate": "2024-10-30",
+      "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80",
+      "description": "城市户外风格，270 Max Air气垫，日常穿搭首选"
+    },
+    {
+      "id": "nike-acg-004",
+      "brand": "Nike ACG",
+      "name": "Komyuter 3D",
+      "priceUSD": 145,
+      "priceCNY": 999,
+      "releaseDate": "2024-09-20",
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80",
+      "description": "3D打印鞋面技术，轻量透气防水"
+    },
+    {
+      "id": "hoka-001",
+      "brand": "Hoka",
+      "name": "Tecton X 2",
+      "priceUSD": 185,
+      "priceCNY": 1349,
+      "releaseDate": "2024-12-08",
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80",
+      "description": "碳纤维越野跑鞋，ProFlyX双密度缓震，竞速利器"
+    },
+    {
+      "id": "hoka-002",
+      "brand": "Hoka",
+      "name": "Speedgoat 5",
+      "priceUSD": 155,
+      "priceCNY": 1099,
+      "releaseDate": "2024-11-15",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+      "description": "Hoka经典款越野跑鞋，厚底缓震极致舒适"
+    },
+    {
+      "id": "hoka-003",
+      "brand": "Hoka",
+      "name": "Clifton 9",
+      "priceUSD": 145,
+      "priceCNY": 999,
+      "releaseDate": "2024-10-20",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80",
+      "description": "轻量公路跑鞋，日常训练和恢复跑首选"
+    },
+    {
+      "id": "hoka-004",
+      "brand": "Hoka",
+      "name": "Elevate 2",
+      "priceUSD": 135,
+      "priceCNY": 899,
+      "releaseDate": "2024-09-30",
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80",
+      "description": "缓震增高跑鞋，厚底设计时尚舒适"
+    },
+    {
+      "id": "hoka-005",
+      "brand": "Hoka",
+      "name": "Mafate Speed 4",
+      "priceUSD": 165,
+      "priceCNY": 1149,
+      "releaseDate": "2024-08-15",
+      "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&q=80",
+      "description": "技术地形越野鞋，双密度中底，稳定性极佳"
+    },
+    {
+      "id": "la-sportiva-001",
+      "brand": "La Sportiva",
+      "name": "Bushido III",
+      "priceUSD": 155,
+      "priceCNY": 1079,
+      "releaseDate": "2024-11-05",
+      "image": "https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=800&q=80",
+      "description": "多地形越野跑鞋，STB稳定系统，意大利精工"
+    },
+    {
+      "id": "la-sportiva-002",
+      "brand": "La Sportiva",
+      "name": "Kaha 2 GTX",
+      "priceUSD": 185,
+      "priceCNY": 1349,
+      "releaseDate": "2024-10-10",
+      "image": "https://images.unsplash.com/photo-1491553895911-0055uj8d4e7d?w=800&q=80",
+      "description": "防水徒步靴，Vibram XS Trek鞋底，Gore-Tex内衬"
+    },
+    {
+      "id": "la-sportiva-003",
+      "brand": "La Sportiva",
+      "name": "Crossover 2.0",
+      "priceUSD": 145,
+      "priceCNY": 999,
+      "releaseDate": "2024-09-05",
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&q=80",
+      "description": "混合地形鞋，Rock Guard保护层，攀爬友好"
+    },
+    {
+      "id": "scarpa-001",
+      "brand": "Scarpa",
+      "name": "Origin GTX",
+      "priceUSD": 195,
+      "priceCNY": 1399,
+      "releaseDate": "2024-11-20",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+      "description": "全能型登山鞋，亚洲楦型设计，Vibram Integral鞋底"
+    },
+    {
+      "id": "scarpa-002",
+      "brand": "Scarpa",
+      "name": "Zen Pro",
+      "priceUSD": 175,
+      "priceCNY": 1249,
+      "releaseDate": "2024-10-25",
+      "image": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800&q=80",
+      "description": "轻量技术登山鞋，快速系带系统，敏捷灵活"
+    },
+    {
+      "id": "scarpa-003",
+      "brand": "Scarpa",
+      "name": "Drago LV",
+      "priceUSD": 215,
+      "priceCNY": 1549,
+      "releaseDate": "2024-09-15",
+      "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=80",
+      "description": "专业攀岩鞋，低帮设计，适合多段攀登"
+    },
+    {
+      "id": "altra-001",
+      "brand": "Altra",
+      "name": "Lone Peak 8",
+      "priceUSD": 145,
+      "priceCNY": 999,
+      "releaseDate": "2024-12-02",
+      "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&q=80",
+      "description": "零落差越野跑鞋，宽鞋头设计，自然步态"
+    },
+    {
+      "id": "altra-002",
+      "brand": "Altra",
+      "name": "Superior 6",
+      "priceUSD": 125,
+      "priceCNY": 849,
+      "releaseDate": "2024-11-10",
+      "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&q=80",
+      "description": "轻量越野跑鞋，Balanced Cushioning零落差设计"
+    },
+    {
+      "id": "altra-003",
+      "brand": "Altra",
+      "name": "Olympus 6",
+      "priceUSD": 155,
+      "priceCNY": 1099,
+      "releaseDate": "2024-10-05",
+      "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80",
+      "description": "厚底越野跑鞋，MAX Cushioning极致缓震"
+    },
+    {
+      "id": "altra-004",
+      "brand": "Altra",
+      "name": "Timp 5",
+      "priceUSD": 145,
+      "priceCNY": 999,
+      "releaseDate": "2024-09-20",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+      "description": "混合地形越野鞋，中等缓冲，全能表现"
+    }
+  ],
+  "lastUpdated": "2025-01-20T00:00:00Z"
+}
